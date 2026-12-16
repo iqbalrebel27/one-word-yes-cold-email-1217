@@ -11,16 +11,15 @@ reply-"yes" CTA, a value-adding day-3 follow-up, and a numbered
 day-10 breakup. Entry for the make.fun bounty "Cold Email Formula
 Any Sales Team Can Send".
 
-`main.py` (Python 3 stdlib) and `main.ts` (Node 22 stdlib) write the
-identical formula text (under 1000 characters, UTF-8) to
-`/output/entry.txt`, mirrored to `./output/entry.txt` for local runs.
+`main.py` (Python 3 stdlib only) writes the formula text (under 1000
+characters, UTF-8) to `$MAKEFUN_OUTPUT_DIR/entry.txt` when set, else
+`/output/entry.txt`, mirrored best-effort to `./output/entry.txt` for
+local runs.
 
 ## Run it
 
 ```sh
 python3 main.py && cat output/entry.txt
-# or
-node main.ts && cat output/entry.txt
 ```
 
 ---
